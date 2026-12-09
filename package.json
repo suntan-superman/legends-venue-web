@@ -7,7 +7,11 @@
     "dev": "vite --open --port 5174",
     "start": "vite --open --port 5174",
     "build": "vite build",
-    "preview": "vite preview --port 4174"
+    "preview": "vite preview --port 4174",
+    "test:syncfusion": "playwright test --config=playwright.syncfusion.config.js",
+    "test:syncfusion:smoke": "playwright test --config=playwright.syncfusion.config.js --grep @smoke",
+    "test:syncfusion:report": "playwright show-report playwright-report/syncfusion",
+    "test:syncfusion:production": "playwright test --config=playwright.syncfusion.production.config.js"
   },
   "dependencies": {
     "@syncfusion/ej2-base": "35.1.37",
@@ -28,6 +32,7 @@
     "react-router-dom": "^6.20.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.1",
     "@vitejs/plugin-react": "^4.2.1",
     "vite": "^5.0.8"
   }
