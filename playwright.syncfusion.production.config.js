@@ -9,6 +9,6 @@ export default defineConfig({
   expect: { timeout: 12_000 },
   reporter: [['list'], ['html', { outputFolder: 'playwright-report/syncfusion-production', open: 'never' }], ['junit', { outputFile: 'test-results/syncfusion-production-junit.xml' }]],
   outputDir: 'test-results/syncfusion-production',
-  use: { baseURL: process.env.SYNCFUSION_PRODUCTION_URL || 'https://legends-lounge-events.netlify.app', ...devices['Desktop Chrome'], trace: 'retain-on-failure', screenshot: 'only-on-failure' },
+  use: { baseURL: process.env.SYNCFUSION_PRODUCTION_URL || 'https://legendsvenue.netlify.app', ...devices['Desktop Chrome'], trace: 'retain-on-failure', screenshot: 'only-on-failure' },
   projects: [{ name: 'chromium-production', use: { ...devices['Desktop Chrome'] } }],
 });

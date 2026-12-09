@@ -3,7 +3,7 @@ import { test, expect } from '@playwright/test';
 test('production public calendar renders and supports read-only navigation @production', async ({ page }) => {
   const pageErrors = [];
   page.on('pageerror', (error) => pageErrors.push(error.message));
-  await page.goto('/', { waitUntil: 'domcontentloaded' });
+  await page.goto('/availability', { waitUntil: 'domcontentloaded' });
   await expect(page.locator('body')).toContainText(/Legends|Private Event Calendar/i);
   const scheduler = page.locator('.e-schedule');
   await expect(scheduler).toBeVisible();
