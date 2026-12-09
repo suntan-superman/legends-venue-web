@@ -3,15 +3,7 @@ import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 import { registerLicense } from "@syncfusion/ej2-base";
 import App from "./App";
-import "@syncfusion/ej2-base/styles/material.css";
-import "@syncfusion/ej2-buttons/styles/material.css";
-import "@syncfusion/ej2-calendars/styles/material.css";
-import "@syncfusion/ej2-dropdowns/styles/material.css";
-import "@syncfusion/ej2-inputs/styles/material.css";
-import "@syncfusion/ej2-lists/styles/material.css";
-import "@syncfusion/ej2-navigations/styles/material.css";
-import "@syncfusion/ej2-popups/styles/material.css";
-import "@syncfusion/ej2-react-schedule/styles/material.css";
+import "@syncfusion/ej2-material-theme/styles/material.css";
 import "./styles/global.css";
 
 const SYNCFUSION_RUNTIME_KEY = "__legends_syncfusion_runtime_ready__";
